@@ -13,7 +13,7 @@
 
 MENÇÃO HONROSA: Vinicius Pereira Polli. (Obrigado pela ajuda!)
 
-![scrum](https://github.com/lucasteixeira03/ASSETS/blob/main/mongoDB.jpg)
+![scrum](assets/mongoDB.jpg)
 
 # Autor
 

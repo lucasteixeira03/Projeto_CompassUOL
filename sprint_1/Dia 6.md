@@ -18,7 +18,7 @@ Ciclo de teste E2E: Cadastrar, Escolher item, Calcular frete, Sacola, Pagamento,
 Este artigo explora como um portfólio de testes bem-arredondado deve ser para ser responsivo, confiável e sustentável.
 
 
-![scrum](https://github.com/lucasteixeira03/ASSETS/blob/main/piramide_tests.png) 
+![scrum](assets/piramide_tests.png) 
 
 # Autor
 

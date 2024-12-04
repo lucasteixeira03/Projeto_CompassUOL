@@ -36,7 +36,7 @@ No dia 3 e 4 destaca-se o conteúdo a respeito de Fundamentos do teste de softwa
 
 -Sempre estar em constante evolução.
 
-![scrum](https://github.com/lucasteixeira03/ASSETS/blob/main/perfil_qa.png) 
+![scrum](assets/perfil_qa.png) 
 
 
 ## Introdução ao Teste de Software

@@ -72,7 +72,7 @@ DICAS: reduzir o alcence do roteador e desligar na ausência de casa.
 -10 itens para aplicar no dia a dia: Encode Data, Validate All Inputs, Implement identity and authentication controls, implement access controls, protect data, implement logging and intrusion detection, leverage security frameworks and libraries e monitor error and exception handling.
 
 
-![scrum](https://github.com/lucasteixeira03/ASSETS/blob/main/seguran%C3%A7a_nuvem.jpg) 
+![scrum](assets/segurança_nuvem.jpg) 
 
 # Autor
 

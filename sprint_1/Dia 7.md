@@ -22,7 +22,7 @@ No dia 7 foi realizado o curso básico de SQL com PostgreSQL, onde criamos um mo
 -Exercícios Propostos foram realizados.
 
 
-![scrum](https://github.com/lucasteixeira03/ASSETS/blob/main/sql.png) 
+![scrum](assets/sql.png) 
 
 # Autor
 

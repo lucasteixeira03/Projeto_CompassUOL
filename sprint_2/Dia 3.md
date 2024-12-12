@@ -19,7 +19,7 @@
       ➡️ Estruturais: Arquitetura da API.  
       ➡️ Segurança: Autenticação - Criar token de acesso. 
 
-![scrum](/sprints/sprint_2//assets_2/API-testing.webp) 
+![scrum](./assets_2/API-testing.webp) 
 
 ### ❗Tipos de Erro (back-end).
    ▶ Gravidade: O nível de dano ajuda a identificar quanto ou que tipo de dano pode ser causado (destrutivo, perigoso).   

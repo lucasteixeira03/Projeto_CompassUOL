@@ -11,13 +11,13 @@
     ▶ Ghirkin e BDD.
 
 ### - MEU QUADRO ISSUE:
-![scrum](/sprints/sprint_2/assets_2/issue_board.png)
+![scrum](./assets_2/issue_board.png)
 
 ## 📚 APIs REST VS RESTFUL
     ▶ Rest: Protocolo HTTP e é baseado em contrato.
     ▶ Restful: Mesmo princípios de REST, a diferença é que a API implementada precisa estar de acordo com todas as regras e restrições definidas para a contrução de APIs Resft.
 
-![scrum](/sprints/sprint_2/assets_2/api_rest.png)
+![scrum](./assets_2/api_rest.png)
 
 ## 📌 DIA 2 - Testes Estáticos (Swagger)
     ▶ Swagger: Documentação da API. Um framework para descrição, consumo e visualização de serviços. Ele guarda a questão relacionada a interface.
@@ -42,7 +42,7 @@
 ### ❌5XX Server Error (Erro do servidor).
    #### Respostas de erro do servidor, indicando que o servidor falhou ao concluir a solicitação.
 
-![scrum](/sprints/sprint_2/assets_2/status_code.png) 
+![scrum](./assets_2/status_code.png) 
 
 ## 📌 DIA 3 - Tipos de erros, validações e boas práticas em testes de API 
    ▶ Headers: Uma parte da requisição que você vai enviar ao servidor. Onde você colocará informações técnicas, ajudando o servidor a processar o envio.  
@@ -65,7 +65,7 @@
       ➡️ Estruturais: Arquitetura da API.  
       ➡️ Segurança: Autenticação - Criar token de acesso. 
 
-![scrum](/sprints/sprint_2//assets_2/API-testing.webp) 
+![scrum](./assets_2/API-testing.webp) 
 
 ### ❗Tipos de Erro (back-end).
    ▶ Gravidade: O nível de dano ajuda a identificar quanto ou que tipo de dano pode ser causado (destrutivo, perigoso).   
@@ -77,7 +77,7 @@
    * Mock: É um recurso de programação que consiste em usar dados fictícios para simular o comportamento de objetos reais.
 
 ### 📝 Matriz Riscos:
-![scrum](/sprints/sprint_2//assets_2/riscos_api.png) 
+![scrum](./assets_2/riscos_api.png) 
 
 ## 📌 DIA 4 - Planejamento de testes
     ▶ O processo de testes ainda é abstrato, ele ainda é uma série de descrições/ideias.
@@ -99,7 +99,7 @@
 
 * Conclusão do teste: Avaliar se os objetivos do teste foram alcançados, preparar relatórios finais e decidir sobre a liberação do produto. Inclui uma análise do que funcionou bem e o que pode ser melhorado em futuros projetos.
 
-![scrum](/sprints/sprint_2/assets_2/7_principios_planejamento_teste.jpg)
+![scrum](./assets_2/7_principios_planejamento_teste.jpg)
 
 ## 📌 DIA 5 - Cobertura de testes de APIs & Testes candidatos à automação
     ▶ Aprendemos como fazer testes automatizados.
@@ -222,29 +222,29 @@
 ### 📖 Atividade:
 #### 1. Crie uma requisição Get para validar o retorno de usuários através da API.
 
-![scrum](/sprints/sprint_2/assets_2/get_verUsuarios_8.png)
+![scrum](.assets_2/get_verUsuarios_8.png)
 
 #### 2. Crie uma requisição Post para cadastrar um novo usuário através da API.
 
-![scrm](/sprints/sprint_2/assets_2/cadastrar_usuario_8.png)
+![scrm](./assets_2/cadastrar_usuario_8.png)
 
 #### 3. Crie uma requisição Get para validar o retorno de um usuário apenas através da API (pode utilizar os IDs dos usuários que vocês irão criar).
 
-![scrum](/sprints/sprint_2/assets_2/get_usuarioID_8.png)
+![scrum](./assets_2/get_usuarioID_8.png)
 
 #### 4. Crie cenários alternativos no cadastro de usuários, explore possíveis erros que podem ocorrer e mapeie as requisições através do Postman
 ##### Teste de usuário sem nome.
-![scrum](/sprints/sprint_2/assets_2/nome_nao_ficar_branco.png)
+![scrum](./assets_2/nome_nao_ficar_branco.png)
 
 ##### Teste criar usuario com o mesmo e-mail.
-![scrum](/sprints/sprint_2/assets_2/erro_email_igual_8.png)
+![scrum](./assets_2/erro_email_igual_8.png)
 
 #### 5. Crie cenários alternativos na atualização de usuários, explore possíveis erros que podem ocorrer e mapeie as requisições através do Postman.
 
-![scrum](/sprints/sprint_2/assets_2/atualizar_usuario_8.png)
+![scrum](./assets_2/atualizar_usuario_8.png)
 
 #### 6. Crie cenários alternativos na exclusão de usuários, explore possíveis erros que podem ocorrer e mapeie as requisições através do Postman.
 
-![scrum](/sprints/sprint_2/assets_2/usuario_delete_8.png)
+![scrum](./assets_2/usuario_delete_8.png)
 
 ## AGRADECIMENTOS AO VINICIUS POLLI !

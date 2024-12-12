@@ -18,7 +18,7 @@
 * Catalogar, periciar e documentar evidências
 * Conhecimento técnicos da infra-estrutura.
 
-![scrum](/sprints/sprint_2/assets_2/analista_qa.jpg) 
+![scrum](./assets_2/analista_qa.jpg) 
 
 ### 📫 Priorização em diferentes aplicações.
     ▶ Priorização de fluxos de testes, definir os fluxos prioritários da aplicação (exemplo video 1 do site de varejo da Natura).

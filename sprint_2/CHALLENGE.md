@@ -34,52 +34,52 @@
 
 #### 🗺️ Mapa Cenário/Planejamento de Testes e Testes Macro:
 
-![scrum](/sprints/sprint_2/assets_2/Cenário_Planejamento_miro.jpg)
+![scrum](./assets_2/Cenário_Planejamento_miro.jpg)
 
 #### 🗺️ Mapa de Plano de Teste - API ServeRest:
 
-![scrum](/sprints/sprint_2/assets_2/mapa_miro.png)
+![scrum](./assets_2/mapa_miro.png)
 
 ### 📝 Issues de Planejamento das aulas:
 
-![scrum](/sprints/sprint_2/assets_2/issue_board.png)
+![scrum](./assets_2/issue_board.png)
 
 ### 🗽 Testes Propostos pela Challenge:
     ▶ Os vendedores (usuários) deverão possuir os campos NOME, E-MAIL, PASSWORD e ADMINISTRADOR:
 
-![srum](/sprints/sprint_2/assets_2/cadastrar_usuario_8.png)
+![srum](./assets_2/cadastrar_usuario_8.png)
 
     ▶ Não deverá ser possível fazer ações e chamadas para usuários inexistentes:
 
-![scrum](/sprints/sprint_2/assets_2/usuario_nao_encontrado_challenge.png) 
+![scrum](./assets_2/usuario_nao_encontrado_challenge.png) 
 
     ▶ Não deve ser possível criar um usuário com e-mail já utilizado:
 
-![scrum](/sprints/sprint_2/assets_2/erro_email_igual_8.png)
+![scrum](./assets_2/erro_email_igual_8.png)
 
     ▶ Caso não seja encontrado usuário com o ID informado no PUT, um novo usuário deverá ser criado:
 
-![scrum](/sprints/sprint_2/assets_2/cadastro_comID_inexistente.png)
+![scrum](./assets_2/cadastro_comID_inexistente.png)
 
     ▶ Não deve ser possível cadastrar usuário com e-mail já utilizado utilizando PUT:
 
-![scrum](/sprints/sprint_2/assets_2/email_igual_put.png)
+![scrum](./assets_2/email_igual_put.png)
 
     ▶ Não deverá ser possível cadastrar usuários com e-mails de provedor gmail e hotmail: (gmail falhou).
 
-![scrum](/sprints/sprint_2/assets_2/falhou_gmail.png)
+![scrum](./assets_2/falhou_gmail.png)
 
     ▶ Teste com Hotmail: (falhou também).
 
-![scrum](/sprints/sprint_2/assets_2/falhou_hotmail.png)
+![scrum](./assets_2/falhou_hotmail.png)
 
     ▶ Os e-mails devem seguir um padrão válido de e-mail para o cadastro (email abaixo está inválido):
 
-![scrum](/sprints/sprint_2/assets_2/email_invalido.png)
+![scrum](./assets_2/email_invalido.png)
 
     ▶ As senhas devem possuír no mínimo 5 caracteres e no máximo 10 caracteres (senha falhou):
 
-![scrum](/sprints/sprint_2/assets_2/senha_5_10_caracts.png)
+![scrum](./assets_2/senha_5_10_caracts.png)
 
 #### 💣 BUGS ENCONTRADOS:
     ▶ Foi possível criar conta usando @gmail e @hotmail;
@@ -87,7 +87,7 @@
 
 #### Abaixo está a Issue Board relacionado aos bugs encontrados:
 
-![scrum](/sprints/sprint_2/assets_2/issue_bugs_encontrados.png)
+![scrum](./assets_2/issue_bugs_encontrados.png)
 
 ## AGRADECIMENTOS AO VINICIUS POLLI !
 

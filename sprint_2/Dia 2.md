@@ -46,7 +46,7 @@
     ▶ 503 Service Unavaible: O servidor não está pronto para lidar com a solicitação.
     ▶ 504 Gateway timeout: O servidor está agindo como um gateway e não consegue obter uma resposta a tempo para uma solicitação.
 
-   ![scrum](/sprints/sprint_2/assets_2/status_code.png) 
+   ![scrum](./assets_2/status_code.png) 
 
 # Autor
 

@@ -6,7 +6,7 @@
     ▶ Introdução do uso do mapa mental: Como ele pode ajudar na organização de estudos, desenvolvimento de conteúdos e trabalho. Seguido de uma breve história dos mapas mentais.
     ▶ Seção 4: Mapas Mentais no Xmind.
 
-![scrum](/sprints/sprint_2/assets_2/xmind_mapamental.jpg)
+![scrum](./assets_2/xmind_mapamental.jpg)
 
 
 # Autor

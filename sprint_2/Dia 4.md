@@ -18,7 +18,7 @@
 
 * Conclusão do teste: Avaliar se os objetivos do teste foram alcançados, preparar relatórios finais e decidir sobre a liberação do produto. Inclui uma análise do que funcionou bem e o que pode ser melhorado em futuros projetos.
 
-![scrum](/sprints/sprint_2/assets_2/7_principios_planejamento_teste.jpg)
+![scrum](./assets_2/7_principios_planejamento_teste.jpg)
 
 
 # Autor

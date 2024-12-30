@@ -16,7 +16,7 @@ Durante meu ensino médio escolar, nunca me imaginei atuando na área da program
 
 #
 
-## 📚 Minha Experiência na Bolsa da Compass
+## 📚 Minha Experiência na Bolsa da Compass:
 
 A bolsa da Compass, no ano de 2024, chegou como um sonho para mim. Essa marcante primeira experiência na Programação está sendo incrível. Conhecer a área de QA está sendo uma chance perfeita para meu conhecimento e direcionamento dentro da TI. Até o momento, conheci pessoas excelentes, dentre eles se destacam meus colegas de equipe e o nosso Scrum Master. Espero ansiosamento para ver o que me aguarda no futuro, tenho esperança que com muita dedicação e constância, meus objetivos serão alcançados.
 

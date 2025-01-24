@@ -126,3 +126,5 @@ e responsiva, mesmo quando submetido a uma quantidade significativa de usuários
 #
 
 ![performance](./imgns/teste_performance_importancia.png)
+
+#

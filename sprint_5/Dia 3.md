@@ -1,7 +1,7 @@
 ## 📌 - Princípios, Tipos de testes, Geração de Carga, falhas comuns dos testes de performance.
 #
 
-# Resumo do Dia 03
+# Resumo do Dia 03.
 
 ## Princípios de Testes de Performance
 Os testes de performance são fundamentais para garantir que um sistema funcione de maneira eficiente sob diferentes condições de carga. Os principais princípios incluem:

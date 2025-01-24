@@ -27,7 +27,7 @@
 
 - -H: proxy server hostname
 
-- -P: proxy server porta
+- -P: proxy server porta.
 
 #
 

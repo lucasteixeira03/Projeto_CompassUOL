@@ -1,5 +1,5 @@
 ## 📌 - Princípios, Tipos de testes, Geração de Carga, falhas comuns dos testes de performance & Atividade mandatória.
-### 📖 Atividade mandatória
+### 📖 Atividade mandatória.
 
     ▶ Reunido em grupo(formado pelo SM), vocês deverão discutir sobre os princípios do teste de performance, áreas de risco e demais conhecimentos adquiridos até o momento. Após, o grupo deverá elaborar perguntas para levar para o SM e PO sobre a performance da ServeRest, para ser levado em consideração no planejamento de testes.
 

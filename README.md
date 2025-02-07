@@ -41,6 +41,9 @@ A bolsa da Compass, no ano de 2024, chegou como um sonho para mim. Essa marcante
 
 ### **Estudando no momento:**
 ![Postman](https://img.shields.io/badge/postman-0d1117.svg?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![JMeter](https://img.shields.io/badge/jmeter-0d1117.svg?style=for-the-badge&logo=apache-jmeter&logoColor=D22128)
+![K6](https://img.shields.io/badge/k6-0d1117.svg?style=for-the-badge&logo=k6&logoColor=7D64FF)
+
 
 
 

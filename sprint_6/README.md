@@ -106,7 +106,7 @@
 
 ## 🔗 Local de Testes:
 - **Ambiente de Testes:** https://compassuol.serverest.dev/
-- **Ferramentas Utilizadas:** Postman, NewMan, Gitlab, Jmeter e Jira.
+- **Ferramentas Utilizadas:** Postman, NewMan, Gitlab, Jmeter, K6 e Jira.
 - **Documentação:** Swagger Presente no link acima.
 
 ## 🔧 Critérios Usados

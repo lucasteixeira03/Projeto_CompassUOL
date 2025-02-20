@@ -8,7 +8,7 @@
 
 #
 
-### Atividade 
+### Atividade. 
 
 #### Agora que você já sabe como usar os checks do K6 para validar as requisições e respostas HTTP, busque implementar mais checks para aprimorar o seu projeto.
 

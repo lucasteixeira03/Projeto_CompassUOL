@@ -9,7 +9,7 @@
 
 ##### 1- Dentro da pasta data/ crie uma nova pasta com o nome dynamic.
 ##### 2- Dentro da pasta dynamic, crie arquivo e implemente a geração de massas de dados para usuários utilizando o faker.
-##### 3- Crie um novo script de teste e utilize a geração de massas dinâmicas
+##### 3- Crie um novo script de teste e utilize a geração de massas dinâmicas.
 
 #
 

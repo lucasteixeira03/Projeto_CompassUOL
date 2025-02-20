@@ -6,7 +6,7 @@
 
 #
 
-### Atividade 
+### Atividade.
 
 ##### Agora que já entendeu como criar a camada de serviços do projeto com K6, realize esta atividade em 2 etapas:
 

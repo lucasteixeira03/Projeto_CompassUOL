@@ -20,7 +20,7 @@
 
 #
 
-## ♟️Estratégia de testes
+## ♟️Estratégia de testes.
 ## #️⃣ Testes Usuário:
 **📌 (POST) - Cadastro de Usuários:**
     

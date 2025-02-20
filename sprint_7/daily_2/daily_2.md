@@ -6,7 +6,7 @@
 
  - Vamos entender sobre o ciclo de vida dos testes e o funcionamento  das funções **Setup() & Teardown().**
 
- #### SETUP/TEARDOWM
+ #### SETUP/TEARDOWM.
 
 ```
  // 1. init code  
